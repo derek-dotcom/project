@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Next Level | Best Places to Travel</title>
+    <meta name="description" content="Discover travel inspiration and exotic travel destinations with Travel Next Level.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <!-- GSAP for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+    <!-- Header / Nav -->
+    <header class="header">
+        <div class="logo">TravelNext Lvl</div>
+        <nav class="nav">
+            <a href="#">Home</a>
+            <a href="#">Destinations</a>
+            <a href="#">Hotels</a>
+            <a href="#">Blog</a>
+            <a href="#">Contact</a>
+        </nav>
+        <div class="nav-actions">
+            <a href="#">Search</a>
+            <a href="#" class="btn-primary">Login</a>
+        </div>
+    </header>
+
+    <!-- Scroll Animation Section (Image Sequence) -->
+    <section class="hero-sequence-section">
+        <div class="sequence-container">
+            <canvas id="hero-canvas"></canvas>
+            
+            <div class="sequence-content">
+                <h1>Step Into a World of Discovery</h1>
+                <p>Unique travel destinations await to spark curiosity and inspire your next adventure.</p>
+                <a href="#" class="btn-primary">Explore Now</a>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <span class="text">Scroll to explore</span>
+            <div class="line"></div>
+        </div>
+    </section>
+
+    <!-- Section 2: Window to Enchanting Destinations -->
+    <section class="section about-section dark-bg">
+        <div class="container">
+            <div class="section-header">
+                <h2>A Window to Enchanting Destinations</h2>
+                <p>The path to discovery is limitless, revealing breathtaking landscapes and exotic holiday destinations waiting to be explored. Every journey starts with curiosity.</p>
+            </div>
+            
+            <div class="image-grid">
+                <div class="grid-item tall">
+                    <img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Destination 1">
+                    <div class="overlay">
+                        <h3>Tropical Escapes</h3>
+                    </div>
+                </div>
+                <div class="grid-item">
+                    <img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Destination 2">
+                    <div class="overlay">
+                        <h3>Hidden Gems</h3>
+                    </div>
+                </div>
+                <div class="grid-item">
+                    <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Destination 3">
+                    <div class="overlay">
+                        <h3>City Wonders</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Exotic Destinations -->
+    <section class="section exotic-section">
+        <div class="container">
+            <div class="split-layout">
+                <div class="text-content">
+                    <h2>Travel to Exotic Destinations Where Nature Meets Adventure</h2>
+                    <p>Travel to places where the beauty of nature and human wonder meet in absolute harmony. Let your curiosity guide you to the best adventure travel destinations and exclusive getaways.</p>
+                    <a href="#" class="btn-secondary">Read Guides</a>
+                </div>
+                <div class="slider-content">
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Paris">
+                        <div class="card-info">
+                            <h4>Paris, France</h4>
+                            <span>City of Light</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <div class="logo">TravelNext Lvl</div>
+                <p>Curating the best places to travel around the globe.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Explore</h4>
+                <a href="#">Destinations</a>
+                <a href="#">Hotels</a>
+                <a href="#">Blog</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Cookie Policy</a>
+                <a href="#">Imprint</a>
+            </div>
+            <div class="footer-col">
+                <h4>Social</h4>
+                <a href="#">Instagram</a>
+                <a href="#">TikTok</a>
+                <a href="#">YouTube</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Travel Next Level. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
